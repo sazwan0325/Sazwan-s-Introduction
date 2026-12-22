@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sazwan's Introduction | Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Sazwan's Introduction</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Homepage</a></li>
+        <li><a href="biodata.html">My Biodata</a></li>
+        <li><a href="portfolio.html">My Portfolio</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+      </ul>
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+
+  <main class="container fluid-entrance">
+    <h1 class="section-title">Gallery</h1>
+
+    <!-- Horizontal Sliding Pictures (Posters, Social Media Posts & Artwork with Full-Screen Preview) -->
+    <div class="slider-header">
+      <h2 class="sub-heading">Posters, Social Media Posts & Artwork</h2>
+      <div class="slider-controls">
+        <button type="button" class="slider-btn" onclick="slideTrack('pictureTrack', -1)" aria-label="Previous pictures">‹</button>
+        <button type="button" class="slider-btn" onclick="slideTrack('pictureTrack', 1)" aria-label="Next pictures">›</button>
+      </div>
+    </div>
+
+    <div id="pictureTrack" class="landscape-track" role="region" aria-label="Posters, Social Media Posts and Artwork slider">
+      <article
+        class="portrait-slide previewable-slide"
+        role="button"
+        tabindex="0"
+        aria-label="Open full-screen preview for Promotional Poster Design"
+        onclick="openPreviewModal('image/32.jpg', 'Promotional Poster Design', 'Poster layout with structured hierarchy and clean visual balance.')"
+      >
+        <img
+          src="image/32.jpg"
+          alt="Promotional Poster Design"
+          class="portrait-img"
+        />
+        <div class="slide-caption">
+          <h3>Promotional Poster Design</h3>
+          <p>Tap to view full-screen poster details.</p>
+        </div>
+      </article>
+
+      <article
+        class="portrait-slide previewable-slide"
+        role="button"
+        tabindex="0"
+        aria-label="Open full-screen preview for Promotional Poster Design"
+        onclick="openPreviewModal('image/48.jpg', 'Promotional Poster Design', 'Engaging visual post crafted for social feeds and promotions.')"
+      >
+        <img
+          src="image/48.jpg"
+          alt="Promotional Poster Design"
+          class="portrait-img"
+        />
+        <div class="slide-caption">
+          <h3>Promotional Poster Design</h3>
+          <p>Tap to view full-screen poster details.</p>
+        </div>
+      </article>
+
+      <article
+        class="portrait-slide previewable-slide"
+        role="button"
+        tabindex="0"
+        aria-label="Open full-screen preview for Social Media Post Design"
+        onclick="openPreviewModal('image/SM CONTENT.png', 'Social Media Post Design', 'Engaging visual post crafted for social feeds and promotions.')"
+      >
+        <img
+          src="image/SM CONTENT.png"
+          alt="Social Media Post Design"
+          class="portrait-img"
+        />
+        <div class="slide-caption">
+          <h3>Social Media Post Design</h3>
+          <p>Tap to view full-screen Social media visual.</p>
+        </div>
+      </article>
+
+      <article
+        class="portrait-slide previewable-slide"
+        role="button"
+        tabindex="0"
+        aria-label="Open full-screen preview for Photography & Retouching"
+        onclick="openPreviewModal('image/LRC EDIT.jpg', 'Photography & Retouching', 'Color-tuned photography for promotional and storytelling.')"
+      >
+        <img
+          src="image/LRC EDIT.jpg"
+          alt="Photography & Retouching"
+          class="portrait-img"
+        />
+        <div class="slide-caption">
+          <h3>Photography & Retouching</h3>
+          <p>Tap to view full-screen photo edit.</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- Horizontal Sliding Promotional Videos (Portrait Thumbnail + Social Media Link) -->
+    <div class="slider-header">
+      <h2 class="sub-heading">Promotional Videos</h2>
+      <div class="slider-controls">
+        <button type="button" class="slider-btn" onclick="slideTrack('portraitVideoTrack', -1)" aria-label="Previous portrait videos">‹</button>
+        <button type="button" class="slider-btn" onclick="slideTrack('portraitVideoTrack', 1)" aria-label="Next portrait videos">›</button>
+      </div>
+    </div>
+
+    <div id="portraitVideoTrack" class="landscape-track" role="region" aria-label="Portrait videos slider">
+      <article class="portrait-slide">
+        <a
+          href="https://www.instagram.com/share/HqEFNZTGc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="video-link-card"
+          aria-label="Watch Kuala Lumpur Attractions with Mercure Kuala Lumpur Shaw Parade (Lalaport) on social media"
+        >
+          <div class="video-poster-wrap">
+            <img
+              src="image/LALAPORT TN.jpeg"
+              alt="Kuala Lumpur Attractions with Mercure Kuala Lumpur Shaw Parade (Lalaport) thumbnail"
+              class="portrait-thumb-img"
+            />
+            <span class="video-play-badge" aria-hidden="true">▶</span>
+            <span class="video-platform-tag">Watch Video ↗</span>
+          </div>
+          <div class="slide-caption">
+            <h3>KUALA LUMPUR ATTRACTIONS WITH MERCURE KUALA LUMPUR SHAW PARADE (LALAPORT)</h3>
+            <p>Promotional video for Kuala Lumpur attractions near MERCURE KUALA LUMPUR SHAW PARADE.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="portrait-slide">
+        <a
+          href="https://www.instagram.com/share/EOTDfPyZC"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="video-link-card"
+          aria-label="Watch Kuala Lumpur Attractions with Mercure Kuala Lumpur Shaw Parade (Berjaya Times Square) on social media"
+        >
+          <div class="video-poster-wrap">
+            <img
+              src="image/MKLSP TO BTS THUMBNAIL.jpg"
+              alt="Kuala Lumpur Attractions with Mercure Kuala Lumpur Shaw Parade (Berjaya Times Square) thumbnail"
+              class="portrait-thumb-img"
+            />
+            <span class="video-play-badge" aria-hidden="true">▶</span>
+            <span class="video-platform-tag">Watch Video ↗</span>
+          </div>
+          <div class="slide-caption">
+            <h3>KUALA LUMPUR ATTRACTIONS WITH MERCURE KUALA LUMPUR SHAW PARADE (BERJAYA TIMES SQUARE)</h3>
+            <p>Promotional video for Kuala Lumpur attractions near MERCURE KUALA LUMPUR SHAW PARADE.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="portrait-slide">
+        <a
+          href="https://www.instagram.com/share/F_hr0MB0V"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="video-link-card"
+          aria-label="Watch Kuala Lumpur Attractions from Mercure Kuala Lumpur Shaw Parade (TRX) on social media"
+        >
+          <div class="video-poster-wrap">
+            <img
+              src="image/TRX.jpeg"
+              alt="Kuala Lumpur Attractions from Mercure Kuala Lumpur Shaw Parade (TRX) thumbnail"
+              class="portrait-thumb-img"
+            />
+            <span class="video-play-badge" aria-hidden="true">▶</span>
+            <span class="video-platform-tag">Watch Video ↗</span>
+          </div>
+          <div class="slide-caption">
+            <h3>KUALA LUMPUR ATTRACTIONS FROM MERCURE KUALA LUMPUR SHAW PARADE (TRX)</h3>
+            <p>Promotional video for Kuala Lumpur attractions near MERCURE KUALA LUMPUR SHAW PARADE.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="portrait-slide">
+        <a
+          href="https://www.instagram.com/share/FTejfkX2w"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="video-link-card"
+          aria-label="Watch Diwali Preparations at Mercure Kuala Lumpur Shaw Parade on social media"
+        >
+          <div class="video-poster-wrap">
+            <img
+              src="image/DIWALI PREPARATION THUMBNAIL.jpg"
+              alt="Diwali Preparations at Mercure Kuala Lumpur Shaw Parade thumbnail"
+              class="portrait-thumb-img"
+            />
+            <span class="video-play-badge" aria-hidden="true">▶</span>
+            <span class="video-platform-tag">Watch Video ↗</span>
+          </div>
+          <div class="slide-caption">
+            <h3>DIWALI PREPARATIONS AT MERCURE KUALA LUMPUR SHAW PARADE</h3>
+            <p>Decorating hotel's premises for the Diwali festival.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="portrait-slide">
+        <a
+          href="https://www.instagram.com/share/IFVSxH4do"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="video-link-card"
+          aria-label="Watch Meet and Greet Wira and Manja on social media"
+        >
+          <div class="video-poster-wrap">
+            <img
+              src="image/MNG WNM TN.jpeg"
+              alt="Meet and Greet Wira and Manja thumbnail"
+              class="portrait-thumb-img"
+            />
+            <span class="video-play-badge" aria-hidden="true">▶</span>
+            <span class="video-platform-tag">Watch Video ↗</span>
+          </div>
+          <div class="slide-caption">
+            <h3>MEET AND GREET WIRA & MANJA (HANG TUAH LRT STATION NEAR MERCURE KUALA LUMPUR SHAW PARADE)</h3>
+            <p>Promoting the nearest event happening at the hotel while mentioning about the strategic location of the hotel.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="portrait-slide">
+        <a
+          href="https://www.tiktok.com/@sazuwu/video/7586197695262493960?is_from_webapp=1&sender_device=pc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="video-link-card"
+          aria-label="Watch Pulau Papan Promotional Video on social media"
+        >
+          <div class="video-poster-wrap">
+            <img
+              src="image/PULAU PAPAN TN.jpeg"
+              alt="Pulau Papan Promotional Video thumbnail"
+              class="portrait-thumb-img"
+            />
+            <span class="video-play-badge" aria-hidden="true">▶</span>
+            <span class="video-platform-tag">Watch Video ↗</span>
+          </div>
+          <div class="slide-caption">
+            <h3>PULAU PAPAN PROMOTIONAL VIDEO (VIDEO ASSIGNMENT)</h3>
+            <p>Promoting places at Labuan through a short promotional video to increase the exposure of the island.</p>
+          </div>
+        </a>
+      </article>
+    </div>
+  </main>
+
+  <!-- Full-Screen Poster & Artwork Preview Modal -->
+  <div id="previewModal" class="modal-backdrop fullscreen-preview-backdrop" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+    <div class="modal-box fullscreen-preview-box">
+      <button type="button" class="fullscreen-close-icon" onclick="closePreviewModal()" aria-label="Close full-screen preview">✕</button>
+      <img id="previewImg" src="" alt="Gallery Preview" />
+      <h3 id="previewTitle" class="modal-title"></h3>
+      <p id="previewDesc" class="modal-desc"></p>
+      <button type="button" class="btn-elegant modal-close" onclick="closePreviewModal()">Close Preview</button>
+    </div>
+  </div>
+
+  <footer>
+    <p class="footer-title">Connect With Sazwan</p>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/muhammadsazwan" target="_blank" rel="noopener" class="footer-pill">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19ZM8.34 17.34V10.67H6.12V17.34H8.34ZM7.23 9.76C8 9.76 8.47 9.25 8.47 8.61C8.46 7.96 8 7.47 7.25 7.47C6.5 7.47 6 7.96 6 8.61C6 9.25 6.48 9.76 7.21 9.76H7.23ZM18 17.34V13.6C18 11.59 16.93 10.66 15.5 10.66C14.35 10.66 13.84 11.29 13.55 11.73V10.67H11.33C11.36 11.27 11.33 17.34 11.33 17.34H13.55V13.62C13.55 13.42 13.56 13.22 13.62 13.08C13.78 12.68 14.15 12.27 14.77 12.27C15.57 12.27 15.89 12.88 15.89 13.77V17.34H18Z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.instagram.com/saz.wannn" target="_blank" rel="noopener" class="footer-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="mailto:sazwanbakri@gmail.com" class="footer-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>sazwanbakri.com</span>
+      </a>
+      <a href="tel:+60 11-2432 4584" class="footer-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>+60 11-2432 4584</span>
+      </a>
+    </div>
+    <p class="footer-copy">Sazwan's Introduction &copy; 2026</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
